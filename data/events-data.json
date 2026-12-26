@@ -564,7 +564,7 @@ const tournamentData = [
     ]
   },
   {
-    "name": "M&S World Championship 2025",
+    "name": "M&S World Championship 2026",
     "participants": [
       {
         "name": "Name",
@@ -622,7 +622,7 @@ const tournamentData = [
       },
       {
         "name": "PJ",
-        "msid": "#N/A",
+        "msid": null,
         "result": "9th",
         "roundWins": 0
       },
@@ -670,13 +670,13 @@ const tournamentData = [
       },
       {
         "name": "Adam",
-        "msid": "#N/A",
+        "msid": null,
         "result": "17th",
         "roundWins": 0
       },
       {
         "name": "Sir_Isaiah",
-        "msid": "#N/A",
+        "msid": null,
         "result": "16th",
         "roundWins": 0
       },
