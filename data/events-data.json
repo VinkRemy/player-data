@@ -576,7 +576,7 @@ const tournamentData = [
         "name": "Fabi",
         "msid": "0194",
         "result": "Winner",
-        "roundWins": 3
+        "roundWins": 4
       },
       {
         "name": "Ricci",
@@ -605,8 +605,8 @@ const tournamentData = [
       {
         "name": "Remy",
         "msid": "0006",
-        "result": "5th",
-        "roundWins": 0
+        "result": "6th",
+        "roundWins": 1
       },
       {
         "name": "✯Catanne★",
@@ -677,13 +677,13 @@ const tournamentData = [
       {
         "name": "Sir_Isaiah",
         "msid": null,
-        "result": "16th",
+        "result": "18th",
         "roundWins": 0
       },
       {
         "name": "yousef3906",
         "msid": 2440,
-        "result": "17th",
+        "result": "19th",
         "roundWins": 0
       }
     ]
